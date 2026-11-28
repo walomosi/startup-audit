@@ -1,5 +1,7 @@
 # Startup Audit
 
+> **Get the build:** [`StartupAudit-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 Windows startup item aggregator.
 
 ## Features
